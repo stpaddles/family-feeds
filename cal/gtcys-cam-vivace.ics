@@ -15,18 +15,6 @@ BEGIN:DAYLIGHT
 TZOFFSETFROM:-0600
 TZOFFSETTO:-0500
 TZNAME:CDT
-DTSTART:20250309T080000
-END:DAYLIGHT
-BEGIN:STANDARD
-TZOFFSETFROM:-0500
-TZOFFSETTO:-0600
-TZNAME:CST
-DTSTART:20251102T070000
-END:STANDARD
-BEGIN:DAYLIGHT
-TZOFFSETFROM:-0600
-TZOFFSETTO:-0500
-TZNAME:CDT
 DTSTART:20260308T080000
 END:DAYLIGHT
 BEGIN:STANDARD
@@ -60,36 +48,6 @@ TZNAME:CST
 DTSTART:20281105T070000
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-DTSTART;TZID=America/Chicago:20261213T130000
-DTEND;TZID=America/Chicago:20261213T150000
-DTSTAMP:20261125T181259Z
-CREATED:20261109T165629Z
-LAST-MODIFIED:20261125T181259Z
-UID:10003705-1797166800-1797174000@gtcys.org
-SUMMARY:Camerata Vivace Dress Rehearsal
-DESCRIPTION:
-URL:https://gtcys.org/event/camerata-vivace-dress-rehearsal-4
-LOCATION:Roseville Lutheran Church\, 1215 Roselawn Ave W\, Saint Paul\, MN\, United States
-CATEGORIES:Camerata Vivace
-GEO:44.999221;-93.15179
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Roseville Lutheran Church 1215 Roselawn Ave W Saint Paul MN United States;X-APPLE-RADIUS=500;X-TITLE=1215 Roselawn Ave W:geo:-93.15179,44.999221
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;TZID=America/Chicago:20261213T150000
-DTEND;TZID=America/Chicago:20261213T160000
-DTSTAMP:20261106T214314Z
-CREATED:20260814T170802Z
-LAST-MODIFIED:20261106T214314Z
-UID:10003367-1797174000-1797177600@gtcys.org
-SUMMARY:Concertino East and Camerata Vivace Concert
-DESCRIPTION:Conducted by Tamara Gonzalez and Zane Kaiser\, join us for a spirited winter concert capping off a great semester of learning and connection. \nThis concert is free and open to the public\, and all are welcome! We hope to see you there—more details below.
-URL:https://gtcys.org/event/concertino-east-and-camerata-vivace-community-concert
-LOCATION:Roseville Lutheran Church\, 1215 Roselawn Ave W\, Saint Paul\, MN\, United States
-CATEGORIES:Performances & Events,Concertino East,Camerata Vivace
-GEO:44.999221;-93.15179
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Roseville Lutheran Church 1215 Roselawn Ave W Saint Paul MN United States;X-APPLE-RADIUS=500;X-TITLE=1215 Roselawn Ave W:geo:-93.15179,44.999221
-END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Chicago:20270107T190000
 DTEND;TZID=America/Chicago:20270107T204500
