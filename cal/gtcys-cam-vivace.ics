@@ -486,12 +486,12 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;TZID=America/Chicago:20270508T101500
 DTEND;TZID=America/Chicago:20270508T101500
-DTSTAMP:20261001T165242Z
+DTSTAMP:20261221T160058Z
 CREATED:20260819T213915Z
-LAST-MODIFIED:20261001T165242Z
+LAST-MODIFIED:20261221T160058Z
 UID:10003562-1809771300-1809771300@gtcys.org
 SUMMARY:Spring Festival
-DESCRIPTION:
+DESCRIPTION:Experience the energy and artistry of over 1\,000 young musicians at Orchestra Hall. Across three concerts\, Harmony and all 11 orchestras come together to share the highlights of what they’ve been working on this year\, culminating in a powerful combined performance of Holst’s Jupiter that fills the hall and stays with you long after the final note. \nAt this concert\, enjoy a world premiere from composer Nubia Jaime-Donjuan\, commissioned by GTCYS. \nPerforming:  Philharmonia West\, Sinfonia West\, Concertino East\, Camerata Vivace\, Symphony \nTickets available in March 2027—join our mailing list for updates. \n 
 URL:https://gtcys.org/event/spring-festival
 LOCATION:Orchestra Hall\, 1111 Nicollet Mall\, Minneapolis\, MN\, United States
 CATEGORIES:Performances & Events,Philharmonia West,Sinfonia West,Concertino East,Camerata Vivace,Symphony
